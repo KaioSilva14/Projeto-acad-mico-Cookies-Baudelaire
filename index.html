@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Link pra desing -->
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"/>
+
+    <!-- Fim do link do Desing -->
+
+    <!-- Link do Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&display=swap" rel="stylesheet" />
+
+    <!-- Fim do Link das Fontes -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="./styles/output.css" />
+
+    <title>Baudelaire-Cookies</title>
+  </head>
+  <main>
+    <!--header-->
+    <header
+      class="w-full h-[420px] bg-zinc-900 bg-home bg-cover bg-center flex items-center justify-center"
+    >
+      <div class="flex flex-col justify-center items-center text-center">
+        <img
+          src="./assets/logo_lobo_baudelaire.png"
+          alt="Logo do Lobo Baudelaire"
+          class="w-32 h-32 rounded-full shadow-lg hover:scale-110 duration-200"
+        />
+        <h1 class="text-4xl mt-4 mb-2 font-bold text-black">
+          Cookies Baudelaire
+        </h1>
+
+        <span class="text-black font-medium"
+          >Av. Madre Leônia Milito, 1330, Sala 13 - Bela Suíça, Londrina -
+          PR</span
+        >
+
+        <div class="bg-green-600 px-4 py-1 rounded-lg mt-5" id="date-span">
+          <span class="text-white font-medium"
+            >Seg. a Dom. das 10:00 às 18:00</span
+          >
+        </div>
+      </div>
+    </header>
+    <!--fim header-->
+
+    <!--titulo do menu-->
+
+    <div class="mx-auto max-w-7xl px-4 my-8 text-center">
+    <h2 class="font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl uppercase tracking-wider text-black">
+        Explore o nosso menu
+    </h2>
+    </div>
+
+    <!--fim titulo do menu-->
+
+    <!--cards do menu-->
+ <div id="menu">
+    
+    <main class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 justify-items-center max-w-7xl mx-auto px-4 my-10">
+
+    <div class="flex flex-col items-center text-center p-4 max-w-[280px]">
+        <div class="relative w-48 h-48 flex items-center justify-center mb-4">
+            <div class="absolute inset-0 bg-black rounded-full scale-95 -z-10"></div>
+            <img 
+                src="./assets/ALPINO BLACK.png.avif" 
+                alt="ALPINO BLACK" 
+                class="w-44 h-44 object-contain hover:scale-105 duration-300"
+            />
+        </div>
+
+        <h3 class="text-2xl font-black uppercase tracking-wide text-black">
+            ALPINO BLACK
+        </h3>
+
+        <span class="text-lg font-bold text-gray-500 mb-4">120g</span>
+
+        <p class="text-xs font-semibold text-black leading-tight max-w-[220px] min-h-[48px]">
+            Massa de cacau, pedaços de chocolate alpino, recheado com chocolate branco e chocolate meio amargo nobre.
+        </p>
+
+        <button 
+            class="mt-6 w-full py-2 px-6 border-2 border-black rounded-full flex items-center justify-center hover:bg-black hover:text-white transition-all duration-200 add-to-cart-btn"
+            data-name="ALPINO BLACK"
+            data-price="23.50"
+        >
+            <span class="text-lg font-black tracking-wider">R$23,50</span>
+        </button>
+    </div>
+
+    <!--Fim do cards do menu-->
+
+    <!--cards do menu-->
+
+    <div class="flex flex-col items-center text-center p-4 max-w-[280px]">
+        <div class="relative w-48 h-48 flex items-center justify-center mb-4">
+            <div class="absolute inset-0 bg-black rounded-full scale-95 -z-10"></div>
+            <img 
+                src="./assets/BAUDELAIRE.png.avif" 
+                alt="BAUDELAIRE" 
+                class="w-44 h-44 object-contain hover:scale-105 duration-300"
+            />
+        </div>
+
+        <h3 class="text-2xl font-black uppercase tracking-wide text-black">
+            BAUDELAIRE
+        </h3>
+
+        <span class="text-lg font-bold text-gray-500 mb-4">90g</span>
+
+        <p class="text-xs font-semibold text-black leading-tight max-w-[220px] min-h-[48px]">
+            Massa de baunilha, com gotas de chocolate ao leite e recheio de Nutella.
+        </p>
+
+        <button 
+            class="mt-6 w-full py-2 px-6 border-2 border-black rounded-full flex items-center justify-center hover:bg-black hover:text-white transition-all duration-200 add-to-cart-btn"
+            data-name="BAUDELAIRE"
+            data-price="15.00"
+        >
+            <span class="text-lg font-black tracking-wider">R$15,00</span>
+        </button>
+    </div>
+
+    <!--Fim docards do menu-->
+
+    <!--cards do menu-->
+
+    <div class="flex flex-col items-center text-center p-4 max-w-[280px]">
+        <div class="relative w-48 h-48 flex items-center justify-center mb-4">
+            <div class="absolute inset-0 bg-black rounded-full scale-95 -z-10"></div>
+            <img 
+                src="./assets/KITKAT.png.avif" 
+                alt="KITKAT" 
+                class="w-44 h-44 object-contain hover:scale-105 duration-300"
+            />
+        </div>
+
+        <h3 class="text-2xl font-black uppercase tracking-wide text-black">
+            KITKAT
+        </h3>
+
+        <span class="text-lg font-bold text-gray-500 mb-4">120g</span>
+
+        <p class="text-xs font-semibold text-black leading-tight max-w-[220px] min-h-[48px]">
+            massa de baunilha com pedaços de KitKat e chocolate ao leite, recheado com ganache de KitKat 
+
+        </p>
+
+        <button 
+            class="mt-6 w-full py-2 px-6 border-2 border-black rounded-full flex items-center justify-center hover:bg-black hover:text-white transition-all duration-200 add-to-cart-btn"
+            data-name="KITKAT"
+            data-price="24.50"
+        >
+            <span class="text-lg font-black tracking-wider">R$24,50</span>
+        </button>
+    </div>
+
+    <!--Fim do cards do menu-->
+
+    <!--cards do menu-->
+
+    <div class="flex flex-col items-center text-center p-4 max-w-[280px]">
+        <div class="relative w-48 h-48 flex items-center justify-center mb-4">
+            <div class="absolute inset-0 bg-black rounded-full scale-95 -z-10"></div>
+            <img 
+                src="./assets/DOCE DE LEITE.png.avif" 
+                alt="DOCE DE LEITE" 
+                class="w-44 h-44 object-contain hover:scale-105 duration-300"
+            />
+        </div>
+
+        <h3 class="text-2xl font-black uppercase tracking-wide text-black">
+            DOCE DE LEITE
+        </h3>
+
+        <span class="text-lg font-bold text-gray-500 mb-4">120g</span>
+
+        <p class="text-xs font-semibold text-black leading-tight max-w-[220px] min-h-[48px]">
+            massa de baunilha com pedaços de KitKat e chocolate ao leite, recheado com ganache de KitKat 
+
+        </p>
+
+        <button 
+            class="mt-6 w-full py-2 px-6 border-2 border-black rounded-full flex items-center justify-center hover:bg-black hover:text-white transition-all duration-200 add-to-cart-btn"
+            data-name="DOCE DE LEITE E FLOR DE SAL"
+            data-price="19.50"
+        >
+            <span class="text-lg font-black tracking-wider">R$19,50</span>
+        </button>
+    </div>
+
+    <!--Fim do cards do menu-->
+
+    <!--cards do menu-->
+
+    <div class="flex flex-col items-center text-center p-4 max-w-[280px]">
+        <div class="relative w-48 h-48 flex items-center justify-center mb-4">
+            <div class="absolute inset-0 bg-black rounded-full scale-95 -z-10"></div>
+            <img 
+                src="./assets/KINDER.png.avif" 
+                alt="KINDER" 
+                class="w-44 h-44 object-contain hover:scale-105 duration-300"
+            />
+        </div>
+
+        <h3 class="text-2xl font-black uppercase tracking-wide text-black">
+            KINDER
+        </h3>
+
+        <span class="text-lg font-bold text-gray-500 mb-4">120g</span>
+
+        <p class="text-xs font-semibold text-black leading-tight max-w-[220px] min-h-[48px]">
+            Cookie de massa de baunilha, com gotas de chocolate ao leite e branco, recheado com creme de Kinder Bueno White e finalizado com pedaços de Kinder Bueno White
+        </p>
+
+        <button 
+            class="mt-6 w-full py-2 px-6 border-2 border-black rounded-full flex items-center justify-center hover:bg-black hover:text-white transition-all duration-200 add-to-cart-btn"
+            data-name="KINDER"
+            data-price="20.50"
+        >
+            <span class="text-lg font-black tracking-wider">R$20,50</span>
+        </button>
+    </div>
+
+    <!--Fim do cards do menu-->
+
+    <div class="flex flex-col items-center text-center p-4 max-w-[280px]">
+        <div class="relative w-48 h-48 flex items-center justify-center mb-4">
+            <div class="absolute inset-0 bg-black rounded-full scale-95 -z-10"></div>
+            <img 
+                src="./assets/PISTACHE.png.avif" 
+                alt="PISTACHE" 
+                class="w-44 h-44 object-contain hover:scale-105 duration-300"
+            />
+        </div>
+
+        <h3 class="text-2xl font-black uppercase tracking-wide text-black">
+            PISTACHE
+        </h3>
+
+        <span class="text-lg font-bold text-gray-500 mb-4">110g</span>
+
+        <p class="text-xs font-semibold text-black leading-tight max-w-[220px] min-h-[48px]">
+            Cookie de Baunilha com pedaços de Pistache, recheio de ganache de pistache com pistache triturados, chocolate Branco e um toque de chocolate Ruby Callebaut
+        </p>
+
+        <button 
+            class="mt-6 w-full py-2 px-6 border-2 border-black rounded-full flex items-center justify-center hover:bg-black hover:text-white transition-all duration-200 add-to-cart-btn"
+            data-name="PISTACHE"
+            data-price="23.50"
+        >
+            <span class="text-lg font-black tracking-wider">R$23,50</span>
+        </button>
+    </div>
+
+    <!--Fim do cards do menu-->
+
+    <!--cards do menu-->
+
+    <div class="flex flex-col items-center text-center p-4 max-w-[280px]">
+    
+    <div class="relative w-48 h-48 flex items-center justify-center mb-4">
+        <div class="absolute inset-0 bg-black rounded-full scale-95 -z-10"></div>
+        <img 
+            src="./assets/Lótus.png.avif" 
+            alt="Lótus" 
+            class="w-44 h-44 object-contain hover:scale-105 duration-300"
+        />
+    </div>
+
+    <h3 class="text-2xl font-black uppercase tracking-wide text-black">
+        Lótus
+    </h3>
+
+    <span class="text-lg font-bold text-gray-500 mb-4">
+        120g
+    </span>
+
+    <p class="text-xs font-semibold text-black leading-tight max-w-[220px] min-h-[48px]">
+        Cookie de Baunilha com gotas de chocolate ao Leite e Branco, recheio de creme de Biscoito Lotus Biscoff com pedaços crocantes de biscoito e toque caramelizado.
+    </p>
+
+    <button 
+        class="mt-6 w-full py-2 px-6 border-2 border-black rounded-full flex items-center justify-center hover:bg-black hover:text-white transition-all duration-200 add-to-cart-btn"
+        data-name="Lótus"
+        data-price="24.50"
+    >
+        <span class="text-lg font-black tracking-wider">
+            R$24,50
+        </span>
+    </button>
+
+</div>
+
+    <!--Fim do cards do menu-->
+
+    <!--cards do menu-->
+
+    <div class="flex flex-col items-center text-center p-4 max-w-[280px]">
+        <div class="relative w-48 h-48 flex items-center justify-center mb-4">
+            <div class="absolute inset-0 bg-black rounded-full scale-95 -z-10"></div>
+            <img 
+                src="./assets/New York.avif" 
+                alt="New York" 
+                class="w-44 h-44 object-contain hover:scale-105 duration-300"
+            />
+        </div>
+
+        <h3 class="text-2xl font-black uppercase tracking-wide text-black">
+            New York
+        </h3>
+
+        <span class="text-lg font-bold text-gray-500 mb-4">120g</span>
+
+        <p class="text-xs font-semibold text-black leading-tight max-w-[220px] min-h-[48px]">
+            massa estilo americano com um toque de baunilha, úmida por dentro e crocante por fora, com pedaços de chocolate belga ao leite e pedaços de nozes.
+
+        </p>
+        <button 
+            class="mt-6 w-full py-2 px-6 border-2 border-black rounded-full flex items-center justify-center hover:bg-black hover:text-white transition-all duration-200 add-to-cart-btn"
+            data-name="New York"
+            data-price="28.50"
+        >
+            <span class="text-lg font-black tracking-wider">R$28,50</span>
+        </button>
+    </div>
+
+    <!--Fim do cards do menu-->
+
+    </main>
+
+    <!--titulo do menu-->
+
+    <div class="mx-auto max-w-7xl px-4 my-8 text-center">
+    <h2 class="font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl uppercase tracking-wider text-black">
+        Bebidas Geladas
+    </h2>
+    </div>
+
+    <!--Fim do titulo do menu-->
+
+    <!--Grid de Bebidas Geladas-->
+
+ <main class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 justify-items-center max-w-7xl mx-auto px-4 my-10">
+    
+    <div class="flex flex-col items-center text-center p-4 max-w-[280px]">
+        <div class="relative w-48 h-48 flex items-center justify-center mb-4">
+            <div class="absolute inset-0 bg-black rounded-full scale-95 -z-10"></div>
+            <img 
+                src="./assets/CAPPUCCINO.avif" 
+                alt="CAPPUCCINO" 
+                class="w-44 h-44 object-contain hover:scale-105 duration-300"
+            />
+        </div>
+
+        <h3 class="text-2xl font-black uppercase tracking-wide text-black">
+            CAPPUCCINO
+        </h3>
+
+        <span class="text-lg font-bold text-gray-500 mb-4">120g</span>
+
+        <p class="text-xs font-semibold text-black leading-tight max-w-[220px] min-h-[48px]">
+        sorvete de baunilha, leite gelado, cappuccino, caramelo e chantilly.
+       </p>
+        <button 
+            class="mt-6 w-full py-2 px-6 border-2 border-black rounded-full flex items-center justify-center hover:bg-black hover:text-white transition-all duration-200 add-to-cart-btn"
+            data-name="CAPPUCCINO"
+            data-price="26.50"
+        >
+            <span class="text-lg font-black tracking-wider">R$26,50</span>
+        </button>
+    </div>
+
+    <div class="flex flex-col items-center text-center p-4 max-w-[280px]">
+        <div class="relative w-48 h-48 flex items-center justify-center mb-4">
+            <div class="absolute inset-0 bg-black rounded-full scale-95 -z-10"></div>
+            <img 
+                src="./assets/OVOMALTINE SUPREME.avif" 
+                alt="OVOMALTINE SUPREME" 
+                class="w-44 h-44 object-contain hover:scale-105 duration-300"
+            />
+        </div>
+
+        <h3 class="text-2xl font-black uppercase tracking-wide text-black">
+            OVOMALTINE
+        </h3>
+
+        <span class="text-lg font-bold text-gray-500 mb-4">120g</span>
+
+        <p class="text-xs font-semibold text-black leading-tight max-w-[220px] min-h-[48px]">
+        sorvete de baunilha, leite gelado, cappuccino, caramelo e chantilly.
+       </p>
+        <button 
+            class="mt-6 w-full py-2 px-6 border-2 border-black rounded-full flex items-center justify-center hover:bg-black hover:text-white transition-all duration-200 add-to-cart-btn"
+            data-name="OVOMALTINE SUPREME"
+            data-price="28.50"
+        >
+            <span class="text-lg font-black tracking-wider">R$28,50</span>
+        </button>
+    </div>
+
+    <div class="flex flex-col items-center text-center p-4 max-w-[280px]">
+        <div class="relative w-48 h-48 flex items-center justify-center mb-4">
+            <div class="absolute inset-0 bg-black rounded-full scale-95 -z-10"></div>
+            <img 
+                src="./assets/ICE PISTACHE.avif" 
+                alt="ICE PISTACHE" 
+                class="w-44 h-44 object-contain hover:scale-105 duration-300"
+            />
+        </div>
+
+        <h3 class="text-2xl font-black uppercase tracking-wide text-black">
+            ICE PISTACHE
+        </h3>
+
+        <span class="text-lg font-bold text-gray-500 mb-4">120g</span>
+
+        <p class="text-xs font-semibold text-black leading-tight max-w-[220px] min-h-[48px]">
+        sorvete de baunilha, leite gelado, cappuccino, caramelo e chantilly.
+       </p>
+        <button 
+            class="mt-6 w-full py-2 px-6 border-2 border-black rounded-full flex items-center justify-center hover:bg-black hover:text-white transition-all duration-200 add-to-cart-btn"
+            data-name="ICE PISTACHE"
+            data-price="28.50"
+        >
+            <span class="text-lg font-black tracking-wider">R$28,50</span>
+        </button>
+    </div>
+
+    <div class="flex flex-col items-center text-center p-4 max-w-[280px]">
+        <div class="relative w-48 h-48 flex items-center justify-center mb-4">
+            <div class="absolute inset-0 bg-black rounded-full scale-95 -z-10"></div>
+            <img 
+                src="./assets/FLUFFY.avif" 
+                alt="FLUFFY" 
+                class="w-44 h-44 object-contain hover:scale-105 duration-300"
+            />
+        </div>
+
+        <h3 class="text-2xl font-black uppercase tracking-wide text-black">
+            FLUFFY
+        </h3>
+
+        <span class="text-lg font-bold text-gray-500 mb-4">120g</span>
+
+        <p class="text-xs font-semibold text-black leading-tight max-w-[220px] min-h-[48px]">
+        logurte de morango, Leite. sorvete de baunilha, nesquik, leve toque de cream cheese e chantilly
+       </p>
+        <button 
+            class="mt-6 w-full py-2 px-6 border-2 border-black rounded-full flex items-center justify-center hover:bg-black hover:text-white transition-all duration-200 add-to-cart-btn"
+            data-name="FLUFFY"
+            data-price="28.00"
+        >
+            <span class="text-lg font-black tracking-wider">R$28,00</span>
+        </button>
+    </div>
+
+ </main>
+
+ </div>
+
+     <!--Fim do Grid de Bebidas Geladas-->
+
+        <!--MODAL CART-->
+
+     <div class="bg-black/60 w-full h-full fixed top-0 left-0 z-[99] items-center justify-center hidden"
+     id="cart-modal"
+     >
+
+       <div class="bg-white p-5 rounded-md min-w-[90%] md:min-w-[600px]">
+        <h2 class="text-center font-bold text-2xl mb-2">Meu carrinho</h2>
+
+        <div id="cart-items" class="flex justify-between mb-2 flex-col"></div>
+
+        <p class="font-bold">Total: <span id="cart-total">0.00</span></p>
+
+        <p class="font-bold mt-4">Endereço de entrega:</p>
+        <input 
+          type="text" 
+          placeholder="Digite seu endereço completo..." 
+          id="address" 
+          class="w-full border-2 p-1 rounded my-1" 
+        />
+        <p class="text-red-500 hidden" id="address-warn">Digite seu endereço completo!</p>
+
+       <div class="flex items-center justify-between mt-5 w-full">
+        <button id="close-modal-btn">Fechar</button>
+        <button id="checkout-btn" class="bg-green-500 text-white px-4 py-1 rounded">Finalizar Pedido</button>
+       </div>
+
+      </div>
+
+    </div>
+
+
+        <!--FIM DO CART-->
+
+
+     <!--BUTTON DO CARD DE COMPRAS-->
+
+     <footer class="w-full bg-red-500 py-3 fixed bottom-0 z-40 flex items-center justify-center">
+        <button
+        class="flex items-center gap-2 text-white font-bold"
+        id="cart-btn"
+        >
+            (<span id="cart-count">0</span>)
+            Veja meu carrinho
+            <i class="fa fa-cart-plus text-lg text-white"></i>
+        </button>
+     </footer>
+
+     <!--FIM DO BUTTON DO CARD DE COMPRAS-->
+    
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="script.js"></script>
+     
+  </body>
+</html>
